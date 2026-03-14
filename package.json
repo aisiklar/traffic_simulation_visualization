@@ -9,11 +9,11 @@
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --fix --ignore-path .gitignore"
   },
   "dependencies": {
-    "@vue-leaflet/vue-leaflet": "^0.8.3",
-    "leaflet": "^1.9.3",
-    "sass": "^1.58.1",
+    "@vue-leaflet/vue-leaflet": "^0.10.1",
+    "leaflet": "^1.9.4",
+    "sass": "^1.98.0",
     "scss": "^0.2.4",
-    "vue": "^3.2.45"
+    "vue": "^3.5.30"
   },
   "devDependencies": {
     "@rushstack/eslint-patch": "^1.1.4",
